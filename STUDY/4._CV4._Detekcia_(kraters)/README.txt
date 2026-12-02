@@ -1,6 +1,4 @@
 Перед выполнением необходимы папки craters
-и папка references из репозитория
-git clone https://github.com/pytorch/vision.git
 
 # !pip install -U 'git+https://github.com/cocodataset/cocoapi.git#subdirectory=PythonAPI'  # pycocotools
 # !pip install -U albumentations
