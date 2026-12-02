@@ -1,0 +1,6 @@
+segmentation-models-pytorch
+albumentations
+pandas
+opencv-python
+jupyter
+matplotlib

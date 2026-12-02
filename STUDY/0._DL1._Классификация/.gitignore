@@ -1,0 +1,5 @@
+train/
+test/
+.idea
+.venv/
+.ipynb_checkpoints/
