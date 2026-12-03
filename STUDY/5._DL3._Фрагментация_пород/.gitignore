@@ -5,3 +5,6 @@ dataset/
 runs/
 train.json
 .ipynb_checkpoints/
+yolov8x-seg.pt
+yolov8m-seg.pt
+yolov8s-seg.pt

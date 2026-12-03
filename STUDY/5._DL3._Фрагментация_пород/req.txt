@@ -6,3 +6,5 @@ matplotlib
 tqdm
 ultralytics
 pycocotools
+scikit-learn
+pathlib
