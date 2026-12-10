@@ -3,3 +3,4 @@ test_64/
 train/
 .idea/
 .ipynb_checkpoints/
+__pycache__/
