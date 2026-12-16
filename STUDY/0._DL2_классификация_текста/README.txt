@@ -1,6 +1,6 @@
 Был взят набор данных
 
-https://www.kaggle.com/datasets/abhi8923shriv/sentiment-analysis-dataset
+https://www.kaggle.com/datasets/mikhailklemin/kinopoisks-movies-reviews
 
 Набор данных состоит из папки dataset и вложенных pos, neu и neg и в каждой много текстовых файлов по типу 335-39.txt с содержимым по типу:
 "
