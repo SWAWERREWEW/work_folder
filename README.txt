@@ -26,3 +26,5 @@ git commit -c ORIG_HEAD
 
 отправка на github
 git push origin main --force
+
+https://onedrive.live.com/?id=%2Fpersonal%2F93682334f3cc7300%2FDocuments%2FPictures%2FCamera%20Roll&viewid=863365ab%2D4e2c%2D4378%2D86fa%2Dcaf7d04b9966
